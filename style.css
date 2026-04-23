@@ -1,0 +1,78 @@
+/* Configuración General */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Merriweather', serif;
+    /* Colores gradientes solicitados */
+    background: linear-gradient(135deg, #f8b195 0%, #f67280 100%);
+    background-attachment: fixed;
+    color: #2d3436;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Contenedor Principal */
+.container {
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    max-width: 700px;
+    width: 90%;
+    margin: 20px;
+}
+
+/* Títulos y Textos */
+h1 { 
+    color: #c06c84; 
+    margin-bottom: 5px; 
+}
+
+.dni { 
+    color: #6c5b7b; 
+    font-size: 0.9em; 
+    margin-bottom: 20px; 
+}
+
+h2 { 
+    border-bottom: 2px solid #f67280; 
+    padding-bottom: 5px; 
+    margin-top: 30px;
+    color: #355c7d;
+}
+
+/* Listas de Contacto */
+.info-contact { 
+    list-style: none; 
+    padding: 0; 
+}
+
+.info-contact li { 
+    margin-bottom: 10px; 
+}
+
+/* Tarjeta de Proyecto */
+.project-card {
+    background: #ffffff;
+    padding: 20px;
+    border-left: 5px solid #f67280;
+    margin-top: 15px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+strong { 
+    color: #f67280; 
+}
+.profile-img {
+    width: 150px;       /* Ancho de la foto */
+    height: 150px;      /* Alto de la foto */
+    border-radius: 50%; /* La hace circular */
+    object-fit: cover;  /* Evita que la imagen se deforme */
+    border: 4px solid #ffffff;
+    display: block;
+    margin: 0 auto 20px auto; /* La centra y le da espacio abajo */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
